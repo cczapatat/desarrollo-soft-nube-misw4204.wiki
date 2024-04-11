@@ -1,0 +1,17 @@
+# MISW-4204-Proyecto-MISW4204-202402-Grupo10
+
+## Integrantes
+
+| **Name**                        | **Email**                   |
+|---------------------------------|-----------------------------|
+| Jhon Edinson Muñoz Riaños       | je.munozr1@uniandes.edu.co  |
+| Juan Carlos Torres Machuca      | jc.torresm1@uniandes.edu.co |
+| Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
+| Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
+
+
+## Documentación
+
+[Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
+
+## Documento Arquitectura
