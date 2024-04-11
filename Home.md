@@ -15,3 +15,7 @@
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
 
 ## Documento Arquitectura
+
+## Analisis de Capacidad
+[Analisis de Capacidad - Semana 2.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/14941898/Analisis.de.Capacidad.-.Semana.2.pdf)
+
