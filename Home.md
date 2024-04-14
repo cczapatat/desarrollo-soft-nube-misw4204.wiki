@@ -15,6 +15,8 @@
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
 
 ## Documento Arquitectura
+[Backend IDRL - Documento de Arquitectura - G10.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/14969358/Backend.IDRL.-.Documento.de.Arquitectura.-.G10.pdf)
+
 
 ## Analisis de Capacidad
 [Analisis de Capacidad - Semana 2.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/14941898/Analisis.de.Capacidad.-.Semana.2.pdf)
