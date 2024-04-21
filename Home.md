@@ -18,7 +18,7 @@
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
 
 ## Video Demostrativo App
-[Video Link](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EchQXmcAozxPnt94rJdCbr8BAxdYXvi_jQ1qVz3U8GsO7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HuWals)
+[Video Link](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/EchQXmcAozxPnt94rJdCbr8BAxdYXvi_jQ1qVz3U8GsO7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=AU9qeu)
 
 ## Documento Arquitectura
 [E2-G10-Arquitectura de la aplicación.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15050716/E2-G10-Arquitectura.de.la.aplicacion.pdf)
