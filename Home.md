@@ -8,7 +8,28 @@
 | Juan Carlos Torres Machuca      | jc.torresm1@uniandes.edu.co |
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
+---
+# Entrega 2
 
+## Release
+[Link](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/releases/tag/entrega2)
+
+## Documentación
+[Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
+
+## Video Demostrativo App
+[Video Link]()
+
+## Documento Arquitectura
+[E2-G10-Arquitectura de la aplicación.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15050716/E2-G10-Arquitectura.de.la.aplicacion.pdf)
+
+## Analisis de Capacidad
+[E2-G10-Análisis de capacidad.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15050724/E2-G10-Analisis.de.capacidad.pdf)
+
+## Informe Pruebas de Carga - Según analis de Capacidad
+
+---
+# Entrega 1
 
 ## Documentación
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
