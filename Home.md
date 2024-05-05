@@ -18,7 +18,7 @@
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
 
 ## Video Demostrativo App
-[Video Link]()
+[Video Link](https://uniandes-my.sharepoint.com/:v:/g/personal/c_zapatat_uniandes_edu_co/ET8GMntKtwtHqDQLmFiyvt0BcO7LekRitId6qVo2uYqCEA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=USfKwK)
 
 ## Documento Arquitectura
 [E2-G10-Arquitectura de la aplicación (Entrega 3).pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15211464/E2-G10-Arquitectura.de.la.aplicacion.Entrega.3.pdf)
