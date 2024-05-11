@@ -9,6 +9,28 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
 ---
+# Entrega 4
+
+## Release
+[Link](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/releases/tag/entrega4)
+
+## Documentación
+[Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
+
+## Video Demostrativo App
+[Video Link]()
+
+## Documento Arquitectura
+[E2-G10-Arquitectura de la aplicación (Entrega 4).pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15283359/E2-G10-Arquitectura.de.la.aplicacion.Entrega.4.pdf)
+
+## Analisis de Capacidad
+[Analisis de Capacidad - Semana 6.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15283361/Analisis.de.Capacidad.-.Semana.6.pdf)
+
+## Informe Pruebas de Carga - Según analis de Capacidad
+[PruebasDeCargarEntrega4-Semana6-G10.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15283362/PruebasDeCargarEntrega4-Semana6-G10.pdf)
+
+
+---
 # Entrega 3
 
 ## Release
