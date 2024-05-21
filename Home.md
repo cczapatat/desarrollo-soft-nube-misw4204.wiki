@@ -12,7 +12,7 @@
 # Entrega 5
 
 ## Release
-[Link]()
+[Link](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/releases/tag/entrega5)
 
 ## Documentación
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
