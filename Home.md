@@ -18,7 +18,7 @@
 [Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
 
 ## Video Demostrativo App
-[Video Link]()
+Video Link
 
 ## Documento Arquitectura
 [E2-G10-Arquitectura de la aplicación (Entrega 5).pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384257/Backend.IDRL.-.Documento.de.Arquitectura.-.G10.pdf)
