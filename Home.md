@@ -24,12 +24,10 @@
 [E2-G10-Arquitectura de la aplicación (Entrega 5).pdf]()
 
 ## Analisis de Capacidad
-[Analisis de Capacidad - Semana 8.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384050/Analisis.de.Capacidad.-.Semana.8.pdf)
-
+[Analisis de Capacidad - Semana 8.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384065/Analisis.de.Capacidad.-.Semana.8.pdf)
 
 ## Informe Pruebas de Carga - Según analis de Capacidad
 [PruebasDeCargarEntrega4-Semana8-G10.pdf]()
-
 
 ---
 # Entrega 4
