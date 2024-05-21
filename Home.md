@@ -9,6 +9,29 @@
 | Cristian Eduardo Parada Criales | c.paradac@uniandes.edu.co   |
 | Cristian Zapata Torres          | c.zapatat@uniandes.edu.co   |
 ---
+# Entrega 5
+
+## Release
+[Link]()
+
+## Documentación
+[Postman](https://documenter.getpostman.com/view/5528678/2sA3BhctkL)
+
+## Video Demostrativo App
+[Video Link]()
+
+## Documento Arquitectura
+[E2-G10-Arquitectura de la aplicación (Entrega 5).pdf]()
+
+## Analisis de Capacidad
+[Analisis de Capacidad - Semana 8.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384050/Analisis.de.Capacidad.-.Semana.8.pdf)
+
+
+## Informe Pruebas de Carga - Según analis de Capacidad
+[PruebasDeCargarEntrega4-Semana8-G10.pdf]()
+
+
+---
 # Entrega 4
 
 ## Release
