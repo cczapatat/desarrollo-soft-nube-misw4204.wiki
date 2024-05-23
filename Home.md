@@ -21,8 +21,7 @@
 Video Link
 
 ## Documento Arquitectura
-[E2-G10-Arquitectura de la aplicación (Entrega 5).pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384257/Backend.IDRL.-.Documento.de.Arquitectura.-.G10.pdf)
-
+[E2-G10-Arquitectura de la aplicación (Entrega 5).pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15410747/Backend.IDRL.-.Documento.de.Arquitectura.-.G10.pdf)
 
 ## Analisis de Capacidad
 [Analisis de Capacidad - Semana 8.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384065/Analisis.de.Capacidad.-.Semana.8.pdf)
