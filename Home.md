@@ -26,7 +26,8 @@
 ## Analisis de Capacidad
 [Analisis de Capacidad - Semana 8.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15384065/Analisis.de.Capacidad.-.Semana.8.pdf)
 
-## Informe Pruebas de Carga - Según analis de Capacidad
+## Informe Pruebas de Carga - Según analisis de Capacidad
+[Pruebas De Carga - Semana 8 -G10.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15427415/Pruebas.De.Carga.-.Semana.8.-G10.pdf)
 
 
 ---
@@ -47,7 +48,7 @@
 ## Analisis de Capacidad
 [Analisis de Capacidad - Semana 6.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15283361/Analisis.de.Capacidad.-.Semana.6.pdf)
 
-## Informe Pruebas de Carga - Según analis de Capacidad
+## Informe Pruebas de Carga - Según analisis de Capacidad
 [PruebasDeCargarEntrega4-Semana6-G10.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15283362/PruebasDeCargarEntrega4-Semana6-G10.pdf)
 
 
@@ -69,7 +70,7 @@
 ## Analisis de Capacidad
 [Analisis de Capacidad - Entrega 3.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15211471/Analisis.de.Capacidad.-.Semana.3.pdf)
 
-## Informe Pruebas de Carga - Según analis de Capacidad
+## Informe Pruebas de Carga - Según analisis de Capacidad
 [PruebasDeCargarEntrega3-Semana5-G10.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15211474/PruebasDeCargarEntrega3-Semana5-G10.pdf)
 
 
@@ -91,7 +92,7 @@
 ## Analisis de Capacidad
 [E2-G10-Análisis de capacidad.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15050724/E2-G10-Analisis.de.capacidad.pdf)
 
-## Informe Pruebas de Carga - Según analis de Capacidad
+## Informe Pruebas de Carga - Según analisis de Capacidad
 [PruebasDeCargarEntrega2-Semana3-G10.pdf](https://github.com/cczapatat/desarrollo-soft-nube-misw4204/files/15050776/PruebasDeCargarEntrega2-Semana3-G10.pdf)
 
 ---
